@@ -1,0 +1,113 @@
+# Authentication & Security Credentials (202612041732)
+
+```
+BACKUP - Authentication & Security Credentials
+Generated: 2026-12-04 17:32   Records: 5
+============================================================
+
+--- Record 1 ---
+Service: app-dr-1.alvarez-byrd.biz
+Username: sa
+Password: P@ssw0rd2024
+Password Sha256: 7416e46ee684301de59d1fe9e37ab0dc955ddee5268494d7c09441d01204e902
+Password Bcrypt: $2b$12$omByCKmNvgozZiHDycGYPGZ17mHs23fDNvoZMAcpArS7hipAgfmfQ
+Api Key: 4778a487-f03a-44d2-be4a-5cd8f2875238
+Client Id: c57437ea-409a-4ba6-89b6-12242b6e1baa
+Client Secret: M.cwGzu1u3dPE-P8iu07IaZ3wjG8Aksy~K..8683
+Oauth Access Token: Bearer eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.eyJzdWIiOiAiNjFiMDM5ZGItZmY4Mi00MzBmLWI2MGItMDAwZmZjNjM1ZTcwIiwgImVtYWlsIjogImppbGw0OEBleGFtcGxlLm5ldCIsICJyb2xlIjogImFkbWluIiwgImlhdCI6IDE3OTM2NzU2NDksICJleHAiOiAxNzk2Mzg5MzUwfQ.PVU1ubg5EL7npxmE1SDp917EDcY-1bjNd3tYRPCHaPk
+Refresh Token: wDQ9v5prGDFlHG3daJ1AGIGwsH9tEbGb72VE6JsXJa6cSTrpdvW3qXzOcvheqWGU
+Db Connection String: postgresql://nlynn:P@ssw0rd2024@app-dr-1.alvarez-byrd.biz:5432/space
+Encryption Key Aes256: 0cb965fa6b8329e854ab286ec0cfbfa2629ba42b71a089e319f5e45d4f5a3d3b
+Ssh Public Key: ssh-rsa slS0W8YIRAsxN3G+8CTzBd4e2FO6THHX4OfKSC7Ow7H/riCKrAaMXINkVgbdAbQZyHBsTVRJz7oWrNIwcJZvuaa6NtCCppeFM65kFHsKuy/cGsyZmEzNrhWxYN6VXW9tcdUgo94aA+mI9FZjXTN2ltC4dMpus0xwPmBBk2E/0t/RYtzLmHPr/q3ZDrLbG6G5aJQskX10qnkWfhqlmjHnTKhJcc+FcC6NIiTC6a2jL3n8hut1x22USyCMKPO0yft4WB8PzSgIrr8714VLY7bv73r1bM5M7QiPPThOZh7c77pKHnbLgEM48mC4Fl8H6qCZ3a0l7mKWBj5qzTin1i8PjMKhc2CqnLK4SIHXUasvhvKFlzdvmVdw kellyjones@desktop-54.willis.com
+
+--- Record 2 ---
+Service: api-dr-9.torres.com
+Username: svc_backup
+Password: DNZ0VUIuCzdPXH#
+Password Sha256: 1b2873666a74c9cb87080c48d2d1859682505269df2435fda30d4eb51a3e64b7
+Password Bcrypt: $2b$12$OtXjSvzyk2Q39.AtHrG.6qw7zCmfXTTumjCtq6A/JNiAXzfGvwDvb
+Api Key: key-f2e92c9531e6e8bf6fef87aaca1a4716d536be65
+Client Id: 1f5bcf24-9b1e-4b61-9c1c-6d02253b028b
+Client Secret: FJhkS~0shMtKdfU5S43ITE8kLki614.LfXP2y7GL
+Oauth Access Token: Bearer eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.eyJzdWIiOiAiYzc1ZjBiMmItODIxNC00OWM5LWFkZWItOWRmMTJlNWZhNzQ4IiwgImVtYWlsIjogIm5oYXJyaXNAZXhhbXBsZS5uZXQiLCAicm9sZSI6ICJhZG1pbiIsICJpYXQiOiAxNzY2MTEwODM3LCAiZXhwIjogMTc5NjM4OTM1MH0.g3iX_y6YFNfOW3kRUdKGqcrlvwKNG_Mp5WdUhsskUuk
+Refresh Token: DTrV5hayKsh2z50lsjqTHcwJLt68hy4Yu49v8p4YDVqKINQMIsL5E4e4wJBQE9UA
+Db Connection String: postgresql://debra41:DNZ0VUIuCzdPXH#@api-dr-9.torres.com:5432/class
+Encryption Key Aes256: 17e1589c4c5c624217ea69619919eca15be5c18912711e6b5fac6f4873343034
+Ssh Public Key: ssh-rsa 8hUWSzMDk8jDcrB6TI9Gw7VeIfvoXGI8jzIqC12XGSGKoPP5d9B/gbe16YvHhzaXEvvAj/5X/2L/Kz2nhfibRS9uJF0CGCmEFPDH3Jfjzze9dVOOBoDFV97YoriApcUFSBY98UsmpYuezMTmPVpysW32+CkmssNzfVvPM9n5lmdWYhcF2yTZ+4OojspzNaBOQpvNxlaHJmGzyhkkdTmewk9FwHaTI7ziNSROWTaoFzNEqSvjgaF2cbWLhRFBC4rLWr4WxtA1dh3NLcQLCsZ3/xzxFPAaHtVc6E9W/WhcnjDvp5GYKbvZw9//rDX9x0AH0jrNXQ9O6EOJpr/KMGWVluPqyZ96rqguzD9BmtUICaFHSOn2hPs/ hailey24@email-17.murphy.com
+Private Key: -----BEGIN OPENSSH PRIVATE KEY-----
+QBEk7OF33f9ue/YAKt4W8gFy5bsoY8bK6RI8MRiw4jyxFjCJxrq9RCpg83UCnt0X
+iQCeSypjuKA8hz7HMxzWvfLVLrzh8KzqivypgizlR+pEFOacUzMiRPv9VW64/0uF
+k8emLZrlP/vla+SdrqVweCzGt2XU2TsgXBCtYbQgz16jTgkDRil+R3RQEPzSsR+v
+lCQnLmxzAP1EW5RBAz1HbAf6CvGROSqJjTtuhx4b3nm5kTPJ1Wk68ir7m9M/phQh
+XLPc6ZbRFfcer+K2mso+zhpl2LqPd1Yk4xKjNZchMpvT1Z9du5a5S7MUElkMgDOd
+wqXMgatnhGeNOVCGTeM2sh08rUoImWdCQsRJBjHr4pzn3u/jTokSXpPWvTasibAw
+9a9UKvNlfRzmn+iTke0OWtomTRuwYsyLb06jraZNAhgUYYM97ZuH+QUtsMSGCJ03
+Lmj4Y6BdPgqE4rQ9rT+OzB0Rj5V4xmE2UKbtFTQVaa5J6mniBlb+nhBvuAUKcZXV
+gbSdTfSTVuaZhc6ShEudry47pCKARiTMl74xWWGDf/rKHNW/2gxfdw4yH4PGW6g8
+gcUufU4PTkChiHaLTCuQso/oLJdVJq0BTST0HzQnKPo49XpmHjH0e6+9gQbqX5qX
+B+NCkPoFahm6U2njY6kE0dUBzUMV6f+E1hSzhqi75scfSiwVenwqTdN7/bEszVsp
+VoWOi+lYPsO+HpsnWjaxaKePt91XDEzIRA/Wej8gs1Y/cybKsh0Yn5BvIpHLRSf6
+krxbrXCPeO4m01QCQpzKY38z8cEIjXdy
+-----END OPENSSH PRIVATE KEY-----
+
+--- Record 3 ---
+Service: app-stg-7.rodriguez.com
+Username: sa
+Password: 4yakJmjyvWJHJj#
+Password Sha256: 506e4e17c143ae228353e2f42357e19564d24e110e24a2ea13563cc6a50761d2
+Password Bcrypt: $2b$12$QR.ohEi21mZyjP93KM7vnmto9x7Cyfqf1iOO7rUpSp37vJJlrJ1kN
+Api Key: api_key_oZzi2B3bYpqmbwJw8BOvyMJ5GfvG9rep
+Client Id: a12d397f-eba6-4463-b64c-1b75d7584f3f
+Client Secret: vwUGk7Kk3cYKq6poE1TR1IWUZgaRx2BajPdB34Ze
+Oauth Access Token: Bearer eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.eyJzdWIiOiAiZTE0Y2JmZTktNzdiZS00OWI4LWI4ZjUtOTY5YTgxMGVkYzlmIiwgImVtYWlsIjogImphbWVzc2NvdHRAZXhhbXBsZS5vcmciLCAicm9sZSI6ICJhZG1pbiIsICJpYXQiOiAxNzc2NTMzMDQxLCAiZXhwIjogMTc5NjM4OTM1MH0.XZsw_CftLKHSGpaUgaZQZ680qIngUuJp4-dNJTZLS5Q
+Refresh Token: R9oTx9xFjB2nkaoGCSSwg6rrXlUe00gtsHkNtv2PBDl1CUlrBJmC3UeitIKAJWAO
+Db Connection String: postgresql://justinmoses:4yakJmjyvWJHJj#@app-stg-7.rodriguez.com:5432/just
+Encryption Key Aes256: e8930e9d000941e76ea094399501a8f76f7a34918c7958273505c8a635050b21
+Ssh Public Key: ssh-rsa 8CbN4RepdJVTliFOLG4Wy1tAXqkmej1q1C8NLGBee0PEekTl/lhF+wlZtgu2Rp5NiVkJzyRhKQ65SRHr4Gg3+ic8ZZTYqBUm8K85PbgAhk4gro/wrFmkh7+Wp/iMed70lY4y8bM4CAtik5AE/0ED3E95J942UTXSPCmknCN2DvUJAG2uXyb0SEPJwqp6VO1LmXTy7hj8NeGHFFWyf8mrRPOC585jtr0A6QKrdm0xJdwKJJQuo1yrpU9ftc5LrdHTxqppjYSO250UivQ7NueSELrVCOi4l4H3TB7ik8tg37V9uNVgo7bloSN8R+R1AKKkmqPBAPRb9iB0Wzkig9x76Hyfq3XN7RhzUX3Ijb8aNMu5YocYodz0 candice04@db-21.baldwin-mcfarland.com
+
+--- Record 4 ---
+Service: api-prod-7.mayo.biz
+Username: qthomas
+Password: Robert_inside35$
+Password Sha256: b3074b364375744b26bc82232237fd43995b8f472bb6d32889e2950e6a782385
+Password Bcrypt: $2b$12$EPs2lencQ8mjO.bOhe/zkrQzzeMVXMswRInWcMhsZku3NI7zSQOK3
+Api Key: key-ee78dd1d55fc13ac510dd71d366cfb92f48cda25
+Client Id: cc749ff3-b517-4e02-9a6f-2a33280705dc
+Client Secret: S7hmHv.ICjC~SvoaKS2R9i~PBGfgXrX-.A.lOFLA
+Oauth Access Token: Bearer eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.eyJzdWIiOiAiYTJjOTgwZWItMTRlNS00ODUzLWEyMTYtMmU3Y2U2ZjNlYzhmIiwgImVtYWlsIjogImxpc2E2N0BleGFtcGxlLmNvbSIsICJyb2xlIjogImFkbWluIiwgImlhdCI6IDE3NzQ0NjIzOTQsICJleHAiOiAxNzk2Mzg5MzUwfQ.uMxcqa7NCEND-Di0viJSqGj5BGZOJpN7yHNa4y6vdZw
+Refresh Token: Hi1Xri1BinTdbKj5Me4gss0fgN8AZOOKJB5R1jf6tYw7Hhg7HBPTOCHv7vTqQySE
+Db Connection String: postgresql://browngregory:Robert_inside35$@api-prod-7.mayo.biz:5432/bad
+Encryption Key Aes256: 0c2cad385cc0a007921e15b7121e037619e71f9e586626a8df9e138e3a01ea07
+Ssh Public Key: ssh-rsa Sp3fT4mDKAwwuZqps05QhwmwVWuPmRRIbZDBCyUTEUPG9UCkUzaLrey5geIg9gixjF+3ypkY4T1g5glP7FbOxWyvPV+UQ7OMBS8G8S0rbP7KHBMrYgGISyx8I75HPWTiwD+qIwjOcrQkRADDyZAC/3c4is3T9nMG4Vj2qBATqhvBNdnqZtTBgk8Vc7PA/hkdTsIw2lvIu6jkYBpjF7en+0qM3tDYQSHhiZgWOslWvYbqv9N5WxKK4dNS9C3tlbgsUwF7t7w/sntzC09C12zrWzcyEd+xAuiMR57fNBwJq2uO80kDFolREhgaf1gvnU6S+QURTxF49PS+prV8onddP8kALgChRRsDpA/6mSmG8dDh59H+M8q2 smithrobert@srv-77.scott-sullivan.biz
+Private Key: -----BEGIN EC PRIVATE KEY-----
+Inr48N3u4DRG7DTK7Nu3XKZwDbP5DquhPckpxMBYv/U0njEXW+tPDbAhtJpkGvK0
+8FdzaO91kUEfGoxVBTNzooyVqRxgyAP6EtmkOG1m8kADNrD+Td/HHdMjWoG2byK4
+VovklLBW5eSTGrAFrc406Vdmx7jM1mwVwAbkMRlmVUhhCO0AYtsJpe4OxVK5Bh+8
+LFX6beXwHevjlf5dzkMivLFqSzDEwQYRjaDnDErgNPl2siGO9xzIFroFm3Hy3eNW
+YmfiMKfxTLGOb/ZJDWOYx1lC5ZNpAGORiAbPwgGfsa2mP522kJqYnN9F6DAKaNUo
+X1SuiE+sJRt7act8bML1D4UqK6evbmyj2Z7xwpzEjv6oKjkcrSGBRsG4ARM8No0P
+/frLpwALx6lFwnNLPUq/XJxw0GFDX4oUZhksRl6LZS+L0aY0a8TbOPkl3DxVWhkH
+sxjjeJNv1umkuPvwDeNOVFpRxfrl/4JPY2FFVq8a7UVxMiL+TpDwp8ryIfuu5ig/
+OgTKApBfqOCa62uyHqgBHjzo22aNbSxdoQzhnmL+QfaylnIWayAuxWcUcRGZqxS+
+O1i3/k0OKNU1IRb4s+jRXTaps+7A0fevG4Awm4DpiODA+iasli/el36MKumjva9q
+RXcxnxUndJ7wC1wiWFfzNkCVN2PhGK4ayAxxCrob1c7wkTfPIDNytPcz5akIics9
+L+t8+BWWAvc7Zpn8oCxfALRGKKYPDA/LKl4FIxHSCT+21PM9aqYImpywt+z2FaEn
+dNKgBhUt0vh7er+xZbUJEqkchN+Upfnb
+-----END EC PRIVATE KEY-----
+
+--- Record 5 ---
+Service: db-prod-6.montes.com
+Username: root
+Password: ityXvxXilEQ0SA#
+Password Sha256: 42b22053145947bc5914153d407f4312caa783ac0ca639b0a181f4aee457243b
+Password Bcrypt: $2b$12$mFKFcztHvTOoSNiePjbZ7nHNqd18WfivJ2t26fj5aZwi4Kcfidesa
+Api Key: key-37f9435c7b56093df5f379452bfa7250318a1699
+Client Id: 030408c8-6eb6-4a2f-a9d4-0008edbcad74
+Client Secret: XY91A1JKdwKvSmgq4g-SQ6lF_~tWevrA3R8w7vvv
+Oauth Access Token: Bearer eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.eyJzdWIiOiAiODYwMDA0MjYtOGI2ZC00YTMyLWEyZjAtZWQ4M2ZmMmE1OTEzIiwgImVtYWlsIjogInVjaHJpc3RlbnNlbkBleGFtcGxlLm9yZyIsICJyb2xlIjogImFkbWluIiwgImlhdCI6IDE3NjUxMzk2MTEsICJleHAiOiAxNzk2Mzg5MzUwfQ.Pq8HHPrwV1rvdQ9i82xJhYEX91zxcwmthdvSYoQ_JUs
+Refresh Token: qKlwlWCNsSLwKz0WX6aYRi2CyQX0ReVwinU8BAGFpj0UoDcWoTqsqOO5B520i5yO
+Db Connection String: postgresql://rodney28:ityXvxXilEQ0SA#@db-prod-6.montes.com:5432/himself
+Encryption Key Aes256: af3e8de4f2bf871e6cf9ea30a07747bb12eaefa66c54c7ed72474ecdb529249a
+Ssh Public Key: ssh-rsa U6xRO/AjWBjOG/+QPcVlhlHjrELgtMzlyweqihKcaiNWHOdOzgVypMD6UMeg+qtcmjvBoiy0Qe30C8/RX5D3WveJx9lIlf/psJcVVIrP8UVNo7CgPUOKDqrOBNsBWZ2ygHUoFvOQOpuMC9EyW8Im48fNFVP26U+dWgKxIzCBfB3boPRzgsF6l5uXj32OaMgRsdkCchZ4B/bT7htwS4KGld8iGGwYZv078ZiauHE4JprEIswooZzIVgWBqOHRzvaAW6jweNw/7d5DhfOD8R5jC1D6MkCAMVyjzKuVgAKtmzOUznfusetWKptAQXRhAFFHC4EoKhDblYogcMXbpPM7lBitqPVN3HekhOaEOMc/A+reOFMz6B09 karen09@web-50.lopez-gray.com
+
+```
