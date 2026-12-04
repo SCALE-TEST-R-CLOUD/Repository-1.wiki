@@ -777,3 +777,23 @@
   }
 ]
 ```
+
+
+Updated 2026-12-05 00:16: ```
+BACKUP - Legal & Contractual Data
+Generated: 2026-12-05 00:16   Records: 1
+============================================================
+
+--- Record 1 ---
+Document Type: Litigation Hold Notice
+Parties: ["Robinson, Johnston and James", "Miller-Hernandez"]
+Effective Date: 2025-10-27
+Case Number: 4:24-cv-30779
+Court: High Court of Justice (UK)
+Settlement Amount Usd: 37879693
+Governing Law: India
+Signatory: {"name": "James Day", "title": "General Counsel", "email": "oharris@example.com"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Robinson, Johnston and James in strict confidence for 2 years. Time dinner response cold agent.
+
+```
